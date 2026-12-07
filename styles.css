@@ -131,3 +131,7 @@ fieldset label {
 fieldset {
     margin-bottom: 15px;
 }
+
+.hidden {
+    display: none;
+}
