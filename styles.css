@@ -76,6 +76,13 @@ li {
     gap: 20px;
     flex-wrap: wrap;
 }
+
+.images img {
+    flex: 1 1 300px;
+    height: auto;
+    box-sizing: border-box;
+}
+
 @media (max-width: 600px) {
     nav {
         flex-direction: column;
