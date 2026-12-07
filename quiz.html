@@ -14,4 +14,83 @@
         <a href="security_tips.html">Security Tips</a>
         <a href="contact.html">Contact</a>
     </nav>
-<body>
+
+    <main>
+        <h1>Risk Assessment Quiz</h1>
+        <p>Answer six quick questions about your business to see your risk level.</p>
+
+        <form id="quiz-form">
+
+            <fieldset>
+                <legend>1. Do you use long passwords containing special characters for each account?</legend>
+                <input type="radio" id="q1-yes" name="q1" value="0" required>
+                <label for="q1-yes">Yes</label>
+                <input type="radio" id="q1-some" name="q1" value="1">
+                <label for="q1-some">Sometimes</label>
+                <input type="radio" id="q1-no" name="q1" value="2">
+                <label for="q1-no">No</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>2. Do you use MFA on email and business accounts?</legend>
+                <input type="radio" id="q2-yes" name="q2" value="0" required>
+                <label for="q2-yes">Yes</label>
+                <input type="radio" id="q2-some" name="q2" value="1">
+                <label for="q2-some">Sometimes</label>
+                <input type="radio" id="q2-no" name="q2" value="2">
+                <label for="q2-no">No</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>3. Are all software and operating systems updated?</legend>
+                <input type="radio" id="q3-yes" name="q3" value="0" required>
+                <label for="q3-yes">Yes</label>
+                <input type="radio" id="q3-some" name="q3" value="1">
+                <label for="q3-some">Sometimes</label>
+                <input type="radio" id="q3-no" name="q3" value="2">
+                <label for="q3-no">No</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>4. Do you back up important files and store them in a secure location?</legend>
+                <input type="radio" id="q4-yes" name="q4" value="0" required>
+                <label for="q4-yes">Yes</label>
+                <input type="radio" id="q4-some" name="q4" value="1">
+                <label for="q4-some">Sometimes</label>
+                <input type="radio" id="q4-no" name="q4" value="2">
+                <label for="q4-no">No</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>5. Do your employees get regular cybersecurity awareness training?</legend>
+                <input type="radio" id="q5-yes" name="q5" value="0" required>
+                <label for="q5-yes">Yes</label>
+                <input type="radio" id="q5-some" name="q5" value="1">
+                <label for="q5-some">Sometimes</label>
+                <input type="radio" id="q5-no" name="q5" value="2">
+                <label for="q5-no">No</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>6. Is your Wi-Fi password-protected, with guests on a separate network?</legend>
+                <input type="radio" id="q6-yes" name="q6" value="0" required>
+                <label for="q6-yes">Yes</label>
+                <input type="radio" id="q6-some" name="q6" value="1">
+                <label for="q6-some">Partly</label>
+                <input type="radio" id="q6-no" name="q6" value="2">
+                <label for="q6-no">No</label>
+            </fieldset>
+
+            <button type="submit">See my results</button>
+        </form>
+
+        <section id="quiz-result" class="quiz-result hidden" aria-live="polite">
+            <h2 id="result-level"></h2>
+            <p id="result-message"></p>
+            <a href="security_tips.html">View security tips for your business</a>
+        </section>
+    </main>
+
+    <script src="quiz.js"></script>
+</body>
+</html>
