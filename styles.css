@@ -160,3 +160,9 @@ fieldset {
     color: navy;
     border: 2px solid navy;
 }
+
+caption {
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
